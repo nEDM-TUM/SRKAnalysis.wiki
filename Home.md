@@ -7,11 +7,12 @@ For study of spin precession and geometric phases in chambered EDM experiments. 
 ## Components
 
 There are two primary components in this repository:
+
 1. The SRK Analysis library which provides interaction with a sqlite3 run database.  
 2. Analysis notebooks which contain explorations and plots related to analysis of SRK
 
 ## Run Database
-SRKAnalysis tracks the input and output of SRK runs using an SQLite database.  This database contains all macro command inputs used to generate the run as well as any summary information (mean average of angles, standard deviation, functional fits etc) that can be analyzed.  Runs can be created based on information from the database and summary information can be easily plotted.
+SRKAnalysis tracks the input and output of SRK runs using an SQLite database.  This database contains all macro command inputs used to generate the run as well as any summary information (mean average of angles, standard deviation, functional fits etc.) that can be analyzed.  Runs can be created based on information from the database and summary information can be easily plotted.
 
 The database used by Matthew Bales for research on non-Gaussian distributions in spin precession is called nedmAnalysis.sqlite .  The columns of this database could be used as a starting point for a new database.
 
