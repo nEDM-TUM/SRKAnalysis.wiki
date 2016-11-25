@@ -19,11 +19,13 @@ The database used by Matthew Bales for research on non-Gaussian distributions in
 ## Setup
 
 1. Dependencies - Download and install all dependencies
+
   A. Python 2.7 and additional libraries (consider [Anaconda](https://www.continuum.io/downloads) for simple installation/management):
     * paramiko
     * sqlite3
     * matplotlib
     * numpy
+
   B. [ROOT](https://root.cern.ch/)
     * Tested with version [5.34.36](https://root.cern.ch/content/release-53436).
 
