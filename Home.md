@@ -74,11 +74,12 @@ Adding a run to the database, creating the macro, and running it on optima.
 	wall_depol=srkmisc.even_sample_over_log(0.000001, 0.00001, 4)
 	for x in wall_depol:
 	    s['DepolAtWallProb'] = x
-	    # Adds the run to the database, makes the macro, syncs it to Optima server, and runs it on Optima
+	    # Adds the run to the database, makes the macro, 
+	    # syncs it to Optima server, and runs it on Optima
 	    srkdata.make_and_run(s,r,"optima") 
 	    time.sleep(2) # To ensure random seeds will be different
 
-Sync results files, analyze them, and add summary information to the database.
+Sync results files based on Run ID number, analyze them, and add summary information to the database.
 
 	rids=range(7610,7614)
 	for rid in rids:
