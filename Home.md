@@ -143,5 +143,7 @@ The following, in a [Jupityr](http://jupyter.org/) notebook, produces a plot fro
 	plt.grid(True)
 	plt.legend(bbox_to_anchor=(0., 1.02, 1., .102), loc=3,
 	           ncol=2, mode="expand", borderaxespad=0., fontsize=26,numpoints=1)
-	plt.savefig(srkglobal.graphs_dir+"Fig3Test.eps", bbox_inches='tight', dpi=600)
+	plt.savefig(srkglobal.graphs_dir+"Fig3Test.png", bbox_inches='tight', dpi=100)
 	plt.show()
+
+![](http://i.imgur.com/1B1HVoq.png)
