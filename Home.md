@@ -86,7 +86,7 @@ Sync results files based on Run ID number, analyze them, and add summary informa
 		srkdata.calc_run_stats_to_database(rid)
 
 
-The following, in a [Jupityr](http://jupyter.org/) notebook, produces a plot from data from the database:
+The following, in a [Jupyter](http://jupyter.org/) notebook, produces a plot from data from the database:
 
 	%matplotlib inline
 	import srkdata
