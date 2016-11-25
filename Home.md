@@ -79,6 +79,7 @@ Adding a run to the database, creating the macro, and running it on optima.
 	    time.sleep(2) # To ensure random seeds will be different
 
 Sync results files, analyze them, and add summary information to the database.
+
 	rids=range(7610,7614)
 	for rid in rids:
 		srkdata.calc_run_stats_to_database(rid)
