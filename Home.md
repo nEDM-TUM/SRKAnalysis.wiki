@@ -32,8 +32,9 @@ The database used by Matthew Bales for research on non-Gaussian distributions in
 
 ## Operation
 
-Matt recorded most of the commands he used for analysis in srkrunlog.py.  What follows is an example of python commands which create runs in the database, make the macros, run them on Optima, and analyze them after running is complete.
+Matt recorded most of the commands he used for analysis in srkrunlog.py.  What follows is an example of python commands to do common tasks.
 
+Adding a run to the database, creating the macro, and running it on optima.
 	import srkdata
 	import srkmisc
 	import srkmultiprocessing
@@ -76,3 +77,10 @@ Matt recorded most of the commands he used for analysis in srkrunlog.py.  What f
 	    # Adds the run to the database, makes the macro, syncs it to Optima server, and runs it on Optima
 	    srkdata.make_and_run(s,r,"optima") 
 	    time.sleep(2) # To ensure random seeds will be different
+
+Sync results files, analyze them, and add summary information to the database.
+	rids=range(7610,7614)
+	for rid in rids:
+		srkdata.calc_run_stats_to_database(rid)
+
+
