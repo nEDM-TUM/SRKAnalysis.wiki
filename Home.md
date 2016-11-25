@@ -1,4 +1,4 @@
-# SRK (Spin Runge Kutta)
+# SRK (Spin Runge Kutta) Analysis
 
 
 ## Purpose
